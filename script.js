@@ -1,4 +1,5 @@
 let recipes = [] ;
+
 const recipe1 = new Object();
 recipe1.name = "Spaghetti Carbonara";
 recipe1.ingredients = ["spaghetti", "Parmesan cheese", "pancetta", "black pepper"];
@@ -31,3 +32,26 @@ const recipe1CookingTime = recipe1.cookingTime;
 console.log(recipe1CookingTime);
 const recipe2CookingTime = recipe2.cookingTime;
 console.log(recipe2CookingTime);
+
+const recipe3 = {
+    name: "Chicken Curry",
+    ingredients : ["chicken breast", "coconut milk", "curry powder", "onion", "garlic"],
+    ratings: [4, 5, 5, 5],
+    cookingTime:42,
+    totalIngredients:null,
+    difficultyLevel:'',
+    averageRating:null
+}
+
+console.log(recipe3);
+
+const recipe4 = {
+  name: 'Vegetable Stir Fry',
+  ingredients: ['broccoli', 'carrot', 'bell pepper'],
+  cookingTime: 15,
+  totalIngredients: null,
+  difficultyLevel: '',
+  ratings: [4, 3, 4, 5],
+  averageRating: null,
+};
+console.log(recipe4);
