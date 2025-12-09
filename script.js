@@ -78,3 +78,12 @@ const getTotalIngredients = (ingredients) => {
     return ingredients.length;
 }
 
+const totalIngredient1 = getTotalIngredients(recipe1.ingredients);
+console.log(totalIngredient1);
+const totalIngredient2 = getTotalIngredients(recipe2.ingredients);
+console.log(totalIngredient2);
+const totalIngredient3 = getTotalIngredients(recipe3.ingredients);
+console.log(totalIngredient3);
+const totalIngredient4 = getTotalIngredients(recipe4.ingredients);
+console.log(totalIngredient4);
+
