@@ -8,6 +8,8 @@ recipe1.totalIngredients = null;
 recipe1.difficultyLevel = "";
 recipe1.averageRating = null;
 
+console.log(recipe1);
+
 const recipe2 = {
     name: "Chicken Curry",
     ingredients : ["chicken breast", "coconut milk", "curry powder", "onion", "garlic"],
@@ -18,4 +20,14 @@ const recipe2 = {
     averageRating:null
 }
 
-console.log(recipe1);
+console.log(recipe2);
+
+const recipe1Name = recipe1.name;
+console.log(recipe1Name);
+const recipe2Name = recipe2.name;
+console.log(recipe2Name);
+
+const recipe1CookingTime = recipe1.cookingTime;
+console.log(recipe1CookingTime);
+const recipe2CookingTime = recipe2.cookingTime;
+console.log(recipe2CookingTime);
