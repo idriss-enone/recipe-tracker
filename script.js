@@ -55,3 +55,6 @@ const recipe4 = {
   averageRating: null,
 };
 console.log(recipe4);
+
+recipes.push(recipe1,recipe2,recipe3,recipe4);
+
