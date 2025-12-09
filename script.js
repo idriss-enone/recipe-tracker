@@ -58,3 +58,12 @@ console.log(recipe4);
 
 recipes.push(recipe1,recipe2,recipe3,recipe4);
 
+const getAverageRating = (array=[]) =>{
+
+    const averageRating = eval(array.join("+")) / array.length;
+    return averageRating;
+    
+}
+
+
+
