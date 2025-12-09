@@ -65,5 +65,12 @@ const getAverageRating = (array=[]) =>{
     
 }
 
-
+const averageRating1 = getAverageRating(recipe1.ratings);
+console.log(averageRating1);
+const averageRating2 = getAverageRating(recipe2.ratings);
+console.log(averageRating2);
+const averageRating3 = getAverageRating(recipe3.ratings);
+console.log(averageRating3);
+const averageRating4 = getAverageRating(recipe4.ratings);
+console.log(averageRating4)
 
