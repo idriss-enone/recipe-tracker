@@ -60,7 +60,7 @@ recipes.push(recipe1,recipe2,recipe3,recipe4);
 
 const getAverageRating = (ratings) =>{
 
-    const averageRating = eval(array.join("+")) / array.length;
+    const averageRating = eval(ratings.join("+")) / ratings.length;
     return averageRating;
     
 }
@@ -98,4 +98,12 @@ const getDifficultyLevel = (cookingTime) =>{
     }
 }
 
+const difficultyLevel1 = getDifficultyLevel(recipe1.difficultyLevel);
+console.log(difficultyLevel1);
+const difficultyLevel2 = getDifficultyLevel(recipe2.difficultyLevel);
+console.log(difficultyLevel2);
+const difficultyLevel3 = getDifficultyLevel(recipe3.difficultyLevel);
+console.log(difficultyLevel3);
+const difficultyLevel4 = getDifficultyLevel(recipe4.difficultyLevel);
+console.log(difficultyLevel4);
 
