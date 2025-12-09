@@ -87,3 +87,15 @@ console.log(totalIngredient3);
 const totalIngredient4 = getTotalIngredients(recipe4.ingredients);
 console.log(totalIngredient4);
 
+const getDifficultyLevel = (cookingTime) =>{
+    if(cookingTime <= 30){
+        return "easy";
+    } else if( cookingTime <= 60){
+        return "medium";
+    }
+    else{
+        return "hard";
+    }
+}
+
+
